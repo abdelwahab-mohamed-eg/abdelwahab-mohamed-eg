@@ -1,16 +1,26 @@
-## Hi there 👋
+# Abdelwahab Mohamed
 
-<!--
-**workabdelwahabmohamed-web/workabdelwahabmohamed-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT support and system administration, based in Cairo.
 
-Here are some ideas to get you started:
+## Work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**IT Administrator & Technical Support Specialist, Mo.group (TEEKA)**, Aug 2023 to present
+
+- Active Directory and Group Policy
+- Windows Server, DNS and DHCP
+- VLANs, Cisco switches and routers
+- Building and maintaining the company network
+- Internal ticketing system
+- Hardware and software support for end users
+
+## Study
+
+Bachelor of Management Information Systems, Higher Institute for Advanced Studies, Katameya (2023-2027). Fourth year, graduating 2027.
+
+## Courses
+
+Raya Academy course completion certificates: CCNA, CCNP, MCSA and cloud.
+
+## Contact
+
+Email: work.abdelwahab.mohamed@gmail.com
